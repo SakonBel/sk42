@@ -213,12 +213,12 @@ export default {
 
 .Main {
   color: black;
-  background-color: salmon;
+  background-color: pink;
   padding: 5px;
 }
 
 .Main-price {
-  color: salmon;
+  color: crimson;
   font-weight: bold;
 }
 
@@ -229,7 +229,7 @@ export default {
 
 .Unit-sales-price {
   color: snow;
-  background-color: darkolivegreen;
+  background-color: crimson;
   padding: 5px;
   font-weight: bold;
 }
@@ -243,12 +243,12 @@ export default {
 
 .Sale {
   color: black;
-  background-color: steelblue;
+  background-color: olivedrab;
   padding: 5px;
 }
 
 .Sale-price {
-  color: steelblue;
+  color: olivedrab;
 }
 
 .Special {

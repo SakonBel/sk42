@@ -139,8 +139,8 @@ export default {
               Number(proPrice["Sales Price"].replace(",", "")) * 0.8
             ).toLocaleString("en-US", { minimumFractionDigits: 2 });
             item.isOnStackPromotion = true;
-            item.proName = "Falls in Style";
-            item.proPeriod = "(1 พ.ย 2569 - 30 พ.ย 2569)";
+            item.proName = "December Wishes";
+            item.proPeriod = "(1 ธ.ค 2569 - 5 ม.ค 2570)";
             item.proCat = "Main";
           }
         });
@@ -156,7 +156,7 @@ export default {
             ).toLocaleString("en-US");
             item.isOnPromotion = true;
             item.proName = "Discount 20%";
-            item.proPeriod = "(1 พ.ย 2569 - 30 พ.ย 2569)";
+            item.proPeriod = "(1 ธ.ค 2569 - 31 ธ.ค 2569)";
             item.proCat = "Special";
           }
         });
@@ -296,6 +296,7 @@ export default {
         <!-- <button class="btn btn-outline-success" type="submit">ค้นหา</button> -->
         <!-- </form> -->
       </div>
+      <p>อัปเดตเมื่อ : 03/12/2026</p>
     </nav>
 
     <main>
@@ -331,5 +332,9 @@ thead {
 thead tr {
   position: sticky;
   top: -1px;
+}
+p {
+  margin: 0 20px 0 auto;
+  font-size: 12px;
 }
 </style>
